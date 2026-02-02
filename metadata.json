@@ -1,0 +1,7 @@
+{
+  "name": "EcoAction Estética Automotiva",
+  "description": "Serviço profissional e personalizado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

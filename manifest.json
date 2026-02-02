@@ -1,0 +1,19 @@
+
+{
+  "short_name": "EcoAction",
+  "name": "EcoAction Estética Automotiva",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait",
+  "description": "Estética Automotiva Profissional"
+}
